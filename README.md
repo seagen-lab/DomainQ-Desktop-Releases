@@ -4,13 +4,18 @@ Installers for **DomainQ Desktop** on macOS and Windows. Get them from **[Releas
 
 DomainQ checks one keyword against every IANA top-level domain. Answers come straight from the registries: RDAP via the IANA bootstrap, with WHOIS as fallback. **No middlemen. No account. No ads.**
 
-DomainQ 桌面版安装包（macOS / Windows），请到 **[Releases → 最新版本](https://github.com/seagen-lab/DomainQ-Desktop-Releases/releases/latest)** 下载。输入一个关键词即可查询全部 IANA 后缀，结果直接来自各注册局的 RDAP / WHOIS：不经中间商、无需账号、没有广告。
-
 | System | File |
 |---|---|
 | macOS 10.15+ (Apple silicon and Intel) | `DomainQ_<version>_universal.dmg` |
 | Windows 10 / 11 (x64), installer | `DomainQ_<version>_x64-setup.exe` |
 | Windows 10 / 11 (x64), MSI for managed installs | `DomainQ_<version>_x64_en-US.msi` |
+
+## First launch
+
+The current builds are not signed with a paid developer certificate yet, so the system asks once before the first launch:
+
+- **macOS**: open the `.dmg` and drag DomainQ into Applications, then open it. When macOS says it can't verify the developer, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. On macOS 14 and earlier you can also right-click the app and choose Open.
+- **Windows**: if SmartScreen shows "Windows protected your PC", click **More info → Run anyway**.
 
 ## Features
 
