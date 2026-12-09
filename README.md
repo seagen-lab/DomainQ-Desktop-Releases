@@ -27,11 +27,14 @@ The current builds are not signed with a paid developer certificate yet, so the 
   - spaced words: `quiet fox` → `quietfox`, `quiet-fox`
   - short forms: `fox to go` → `fox2go`, `foxgo`
 - Detail view with registrar, key dates, name servers and raw RDAP / WHOIS. Register links open the registrar's site.
+- Expired domains filter with estimated drop dates and the registry's published deletion timeline when available.
+- Domain history with dated registry events and an optional Wayback Machine lookup.
 - Favorites, history and CSV export. Light and dark themes. Chinese and English.
+- Startup notification when a newer desktop release is available. Check manually from **Settings → About**.
 
 ## Privacy
 
-DomainQ Desktop talks only to `data.iana.org`, to each registry's RDAP server and to registry WHOIS servers. Favorites, history and the lookup cache stay on your computer.
+Domain searches use `data.iana.org` and the registries' RDAP and WHOIS servers. An archive lookup sends the domain name to `archive.org` when you request it. DomainQ checks GitHub for desktop releases. Favorites, search history and the lookup cache stay on your computer.
 
 ## Android
 
